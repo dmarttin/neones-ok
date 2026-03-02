@@ -1,0 +1,7 @@
+dist
+coverage
+playwright-report
+test-results
+pnpm-lock.yaml
+tests/fixtures/*.pdf
+tests/fixtures/*.ai
